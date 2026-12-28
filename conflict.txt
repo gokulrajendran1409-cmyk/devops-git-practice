@@ -1,2 +1,1 @@
-i am learning kubernetes
-
+I am learning Docker and Kubernetes.
